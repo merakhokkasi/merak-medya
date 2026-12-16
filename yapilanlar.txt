@@ -8,4 +8,5 @@
 2026-12-13 | Paranin icadi ve kagit paraya gecis (Claude sohbetinde) | mh_para | ONAYLANDI 13 Ara
 2026-12-14 | "Ateş pahası" deyiminin hikayesi (ATES PAHASI) (Kanuni ve bin bir altin, rivayet; Claude sohbetinde yapildi) | mh_ates | ONAYLANDI 14 Ara, IG paylasildi 14 Ara, YT Oguzhan yukledi 15 Ara
 2026-12-14 | Kayserili cocuk ve altin madalyon (fikra; tuccar "uzak diyarlardan kurnaz tuccar" olarak anlatildi; Claude sohbetinde yapildi) | mh_madalyon | ONAYLANDI 14 Ara, IG paylasildi 15 Ara, YT Oguzhan yukledi 15 Ara
-2026-12-15 | Abdulhamid ve Sahmeran (Yerebatan lahdi rivayeti; Claude sohbetinde yapildi) | mh_sahmeran | ONAYLANDI 15 Ara, IG paylasildi 15 Ara, YT bekliyor
+2026-12-15 | Abdulhamid ve Sahmeran (Yerebatan lahdi rivayeti; Claude sohbetinde yapildi) | mh_sahmeran | ONAYLANDI 15 Ara, IG paylasildi 15 Ara, YT 16 Ara 11:10 otomatik yuklenecek (dosyayi silme)
+2026-12-16 | Cirmen Muharebesi | ATLANDI (Oguzhan istemedi, 15 Ara videosunu reddetti; tekrar yapma) | -
